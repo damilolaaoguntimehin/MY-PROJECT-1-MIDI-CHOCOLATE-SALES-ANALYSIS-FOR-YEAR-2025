@@ -41,6 +41,8 @@ Using Pivot Tables to summarize the sales trend, revenue by country, product, br
 
 — The sales trend line dropped hard in April ($36,590.68) and peaked in June ($74,794.70), likely due to a seasonal event or promotion.
 
+— The best-selling product type was Chocolate Box both in revenue (21.12%), and in units (10,291 units) implying it is both popular and profitable.
+
 — Toblerone’s lead in brand performance ($118,291.29) points to strong brand equity or superior distribution in top countries.
 
 Hypotheses to validate:
@@ -50,6 +52,8 @@ Are inventory shortage hurting April/July sales?
 Is France’s success due to local pricing or better distribution?
 Is the USA underperforming due to distribution or pricing issues?
 For the mid-range transactions — can we boost average order value methods to shift buyers to higher brackets?
+
+
 Post Analysis Insights and Recommendations
 — Revenue by Country:
 
@@ -80,7 +84,7 @@ Conclusion:
 This report wraps up my first end-to-end Excel dashboard project analyzing MIDI chocolate sales in 2025. It summarizes what the data shows about revenue, product and brand performance, seasonality, and geography; documents the data-cleaning and dashboarding steps I took as a beginner to translate raw data into findings and practical recommendations for inventory, promotions, pricing, and further analysis.
 
 The goal is to give stakeholders a sharp, actionable performance snapshot and a plan to boost decisions with better data and automation.
-— The best-selling product type was Chocolate Box both in revenue (21.12%), and in units (10,291 units) implying it is both popular and profitable.
+
 <img width="1864" height="825" alt="Midi Chocolate sales dashboard" src="https://github.com/user-attachments/assets/0e6b6635-0a80-42c5-826a-187eafe31895" />
 <img width="1864" height="825" alt="Midi Chocolate sales dashboard" src="https://github.com/user-attachments/assets/dd37b461-a715-4b41-94ea-a600537e17b5" />
 
