@@ -55,13 +55,18 @@ For the mid-range transactions — can we boost average order value methods to s
 
 
 Post Analysis Insights and Recommendations
+
 — Revenue by Country:
 
 France’s lead is clear — prioritize it for targeted growth investments and investigate successful practices in France that can be applied in the US market.
 
-— Revenue by Product Type: Chocolate Box tops revenue and units share; Pairing other products such as white and dark chocolate bundles with Chocolate Box will boost sales
+— Revenue by Product Type: 
 
-— Sales Trend Line: Fluctuating sales with a summer surge—Implement promotional strategies and ensure inventory for Chocolate Box and Toblerone is ready by May to capture the June rush.
+Chocolate Box tops revenue and units share; Pairing other products such as white and dark chocolate bundles with Chocolate Box will boost sales
+
+— Sales Trend Line: 
+
+Fluctuating sales with a summer surge—Implement promotional strategies and ensure inventory for Chocolate Box and Toblerone is ready by May to capture the June rush.
 
 Develop targeted campaigns for April and similar low-performing months based on insights from peak months. Consider promotions, customer loyalty programs, and feedback collection to boost sales during off-peak times.
 
